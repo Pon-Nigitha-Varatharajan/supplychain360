@@ -38,4 +38,4 @@ DROP TABLE IF EXISTS dim_product;
 ALTER TABLE dim_product_fix RENAME TO dim_product;
 
 DROP TABLE IF EXISTS dim_shipmode;
-ALTER TABLE dim_shipmode_fix RENAME TO dim_shipmode;sqlite3 data/db/supplychain360.db < sql/fix_dims.sql
+ALTER TABLE dim_shipmode_fix RENAME TO dim_shipmode;
